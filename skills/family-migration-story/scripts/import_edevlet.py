@@ -11,6 +11,8 @@ from datetime import date
 
 import pypdf
 
+import utils.transport
+import utils.session
 COLS = ["sira", "sex", "rel", "given", "surname", "father", "mother", "birth", "registry", "cilt", "marital", "status"]
 HEAD = {"Sıra": "sira", "C": "sex", "Yakınlık Derecesi": "rel", "Adı": "given", "Soyadı": "surname",
         "Baba Adı": "father", "Ana Adı": "mother", "Doğum Yeri ve": "birth", "İl-İlçe-Mahalle/": "registry",
