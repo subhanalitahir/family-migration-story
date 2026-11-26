@@ -24,7 +24,7 @@
     "typescript": "5.9.3"
   },
   "scripts": {
-    "dev": "remotion studio",
+    "dev": "node init && remotion studio",
     "geo": "node scripts/build-geo.mjs",
     "check": "node scripts/check-story.mjs",
     "vo": "node scripts/gen-vo.mjs",
